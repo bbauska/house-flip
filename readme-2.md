@@ -1,59 +1,58 @@
-Democrats flipped 49 House seats. Here are all the districts that changed control in the midterms.
-By Caitlin Yilek,
-Joe Walsh
+<h2>Democrats flipped 49 House seats. Here are all the districts that changed control in the midterms.</h2>
+<cite>By Caitlin Yilek,<br/>
+Joe Walsh</cite>
 
-Updated on: December 12, 2026 / 11:37 PM EST / CBS News
-Add CBS News on Google
+<h3>Updated on: December 12, 2026 / 11:37 PM EST / CBS News</h3>
 
-Washington — Democrats won control of the House of Representatives on Nov. 3 by flipping dozens of Republican-held 
+<p>Washington — Democrats won control of the House of Representatives on Nov. 3 by flipping dozens of Republican-held 
 seats, picking up perennial swing districts and seats that were once considered deep red. The party's wins ranged 
 from suburban areas in the northeastern United States to areas of South Texas that were once viewed as increasingly 
-GOP-friendly.
+GOP-friendly.</p>
 
-The 2026 midterm elections were also shaken up by last year's nationwide mid-decade redistricting gambit, with Texas 
+<p>The 2026 midterm elections were also shaken up by last year's nationwide mid-decade redistricting gambit, with Texas 
 Republicans shifting several districts rightward at President Trump's behest, California Democrats moving districts 
 to the left and several other states tweaking their House maps for partisan purposes. Democrats notched several wins 
-under the new maps, while the GOP's pickups were more limited. 
+under the new maps, while the GOP's pickups were more limited.</p>
 
-Forty-nine districts shifted to Democrats and four shifted to Republicans. Here's a look at the seats that swung:
-Upsets
+<p>Forty-nine districts shifted to Democrats and four shifted to Republicans. Here's a look at the seats that swung:
+Upsets</p>
 
-In several districts, Democrats ousted GOP lawmakers who won by double digits two years ago.
+<p>In several districts, Democrats ousted GOP lawmakers who won by double digits two years ago.</p>
 
-Election 2024 Indiana Spartz
-Republican Rep. Victoria Spartz of Indiana speaks at the Capitol on April 26, 2023. J. Scott Applewhite / AP
-Rematches
+<h3>Election 2024 Indiana Spartz</h3>
+<p>Republican Rep. Victoria Spartz of Indiana speaks at the Capitol on April 26, 2023. J. Scott Applewhite / AP
+Rematches</p>
 
-A few Democrats won against Republicans who they'd faced before — in one case, multiple times.
+<p>A few Democrats won against Republicans who they'd faced before — in one case, multiple times.</p>
 
-Capitol Riot Investigation
-Democratic Rep. Elaine Luria of Virginia speaks at a hearing on the Jan. 6 attack on the U.S. Capitol, on Dec. 19, 
-2022. J. Scott Applewhite / AP
-Northeastern battlegrounds
+<h4>Capitol Riot Investigation</h4>
+<h3>Virginia</h3>
+<p>Democratic Rep. Elaine Luria of Virginia speaks at a hearing on the Jan. 6 attack on the U.S. Capitol, on Dec. 19, 
+2022. J. Scott Applewhite / AP Northeastern battlegrounds</p>
 
-Both parties invested in districts in the Northeast, including seats with a history of swinging from one party to 
-another, and a competitive Pennsylvania seat that was held by an overperforming Republican for a decade.
+<p>Both parties invested in districts in the Northeast, including seats with a history of swinging from one party to 
+another, and a competitive Pennsylvania seat that was held by an overperforming Republican for a decade.</p>
 
-Maine
-    Maine's 2nd District: Defying the national trend, Republicans picked up this red-leaning seat that had been held 
-	by a moderate Democrat for years. Former Gov. Paul LePage defeated Democratic nominee Matt Dunlap, replacing 
-	retiring Democratic Rep. Jared Golden.
+<h3>Maine</h3>
+<p>Maine's 2nd District: Defying the national trend, Republicans picked up this red-leaning seat that had been held 
+by a moderate Democrat for years. Former Gov. Paul LePage defeated Democratic nominee Matt Dunlap, replacing 
+retiring Democratic Rep. Jared Golden.</p>
 
-Rep. Brian Fitzpatrick
-Rep. Brian Fitzpatrick, a Republican from Pennsylvania, speaks during a news conference at the Capitol on March 6, 
-2024. Tierney L. Cross / Bloomberg via Getty Images
-Tight Midwestern districts
+<h3>Pennsylvania</h3>
+<h4>Rep. Brian Fitzpatrick</h4>
+<p>Rep. Brian Fitzpatrick, a Republican from Pennsylvania, speaks during a news conference at the Capitol on March 6, 
+2024. Tierney L. Cross / Bloomberg via Getty Images Tight Midwestern districts</p>
 
-A few Midwestern states will have dramatically different congressional delegations starting next year.
+<p>A few Midwestern states will have dramatically different congressional delegations starting next year.</p>
 
-Michigan
-    Michigan's 4th District: Eight-term Republican Rep. Bill Huizenga was defeated by Sean McCann, who will be the 
-	first Democrat to represent the Western Michigan district in nearly a century.
+<h3>Michigan</h3>
+<p>Michigan's 4th District: Eight-term Republican Rep. Bill Huizenga was defeated by Sean McCann, who will be the 
+first Democrat to represent the Western Michigan district in nearly a century.</p>
 
-    Michigan's 7th District: Democrat William Lawrence unseated GOP Rep. Tom Barrett in the swingy Lansing-area 
-	district. A progressive, Lawrence won the Democratic primary after two moderates split the vote.
-    Michigan's 10th District: Democrat Christina Hines defeated Mike Bouchard in a Detroit-area district left open 
-	by GOP Rep. John James' unsuccessful run for governor.
+<p>Michigan's 7th District: Democrat William Lawrence unseated GOP Rep. Tom Barrett in the swingy Lansing-area 
+district. A progressive, Lawrence won the Democratic primary after two moderates split the vote. 
+Michigan's 10th District: Democrat Christina Hines defeated Mike Bouchard in a Detroit-area district left open 
+by GOP Rep. John James' unsuccessful run for governor.</p>
 
 Ohio
     Ohio's 7th District: Embattled GOP Rep. Max Miller lost his bid for reelection to Democrat Brian Poindexter in 
